@@ -11,6 +11,13 @@ I build Android apps and full-stack web apps. I study Software Engineering at Me
 <a href="https://www.linkedin.com/in/tanvirnibir/"><img height="44" alt="LinkedIn" src="./assets/sign-linkedin.svg"></a>&nbsp;
 <a href="mailto:tanvir.nibir@metropolia.fi"><img height="44" alt="Email" src="./assets/sign-email.svg"></a>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-dark.svg">
+  <img width="100%" alt="A developer at a desk by a snowy window, putting a phone app together" src="./assets/desk-light.svg">
+</picture>
+
+<img width="100%" alt="" src="./assets/divider-plow.svg">
+
 ## What I'm building
 
 <a href="https://github.com/Juan-Valen/facility-management-app/tree/Tanvir-Extra-Features-All-fixed"><img align="left" width="270" alt="A phone unlocking a door by NFC" src="./assets/window-weclean.svg"></a>
@@ -43,13 +50,57 @@ An open-source companion app for Sony headphones. In development.
 
 <br clear="both">
 
+<img width="100%" alt="" src="./assets/divider-skate.svg">
+
 ## What I work with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/map-dark.svg">
+  <img width="100%" alt="A snowy tram map of my skills with three lines: mobile, web and backend, and testing and delivery. The stops are listed below." src="./assets/map-light.svg">
+</picture>
 
 **Mobile:** Kotlin, Compose, Coroutines, Ktor, Retrofit, Java  
 **Web and backend:** JavaScript, React, Python, Flask, Node.js, MongoDB  
 **Testing and delivery:** JUnit, pytest, Vitest, Docker, GitHub Actions
 
+<img width="100%" alt="" src="./assets/divider-dog.svg">
+
+## Meet the neighbours
+
+Pick a door and knock.
+
+<details>
+<summary><img height="96" align="middle" alt="Door 1" src="./assets/door-1.svg">&nbsp; <b>Knock on door 1</b></summary>
+<br>
+<img width="100%" alt="A rubber duck in glasses debugging code" src="./assets/neighbour-1.svg">
+</details>
+
+<details>
+<summary><img height="96" align="middle" alt="Door 2" src="./assets/door-2.svg">&nbsp; <b>Knock on door 2</b></summary>
+<br>
+<img width="100%" alt="A cat asleep on a keyboard, pushing to main" src="./assets/neighbour-2.svg">
+</details>
+
+<details>
+<summary><img height="96" align="middle" alt="Door 3" src="./assets/door-3.svg">&nbsp; <b>Knock on door 3</b></summary>
+<br>
+<img width="100%" alt="A software bug sweating in a sauna" src="./assets/neighbour-3.svg">
+</details>
+
+<details>
+<summary><img height="96" align="middle" alt="Door 4" src="./assets/door-4.svg">&nbsp; <b>Knock on door 4</b></summary>
+<br>
+<img width="100%" alt="Two snowmen fighting over one scarf" src="./assets/neighbour-4.svg">
+</details>
+
+## My year on GitHub
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanvirNibir/TanvirNibir/main/output/github-contribution-grid-snake-dark.svg">
   <img alt="My GitHub contributions as a snake game" src="https://raw.githubusercontent.com/TanvirNibir/TanvirNibir/main/output/github-contribution-grid-snake.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/harbour-dark.svg">
+  <img width="100%" alt="A seal in the frozen Helsinki harbour holding a sign that says Kiitos! Thanks for visiting" src="./assets/harbour-light.svg">
 </picture>
